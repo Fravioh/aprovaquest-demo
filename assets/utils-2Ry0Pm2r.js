@@ -1,1 +1,0 @@
-import{d as e}from"./charts-6cgWdwMN.js";import{Cn as t}from"./vendor-DtZZVf2D.js";function n(...n){return t(e(n))}export{n as t};
