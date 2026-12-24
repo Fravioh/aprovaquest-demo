@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="Inter, system-ui, sans-serif">
+  <rect width="480" height="240" fill="#F8FAFC"/>
+  <circle cx="190" cy="124" r="92" fill="#2563EB" fill-opacity=".12" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="290" cy="124" r="92" fill="#16A34A" fill-opacity=".12" stroke="#16A34A" stroke-width="2"/>
+  <g font-size="14" fill="#0F172A" text-anchor="middle">
+    <text x="130" y="22">Português</text><text x="350" y="22">Informática</text>
+  </g>
+  <g font-size="24" font-weight="600" fill="#0F172A" text-anchor="middle">
+    <text x="146" y="132">22</text><text x="240" y="132">8</text><text x="334" y="132">12</text>
+  </g>
+</svg>
