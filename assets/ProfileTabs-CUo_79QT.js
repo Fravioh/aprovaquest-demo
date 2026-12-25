@@ -1,0 +1,1 @@
+import{A as e}from"./index-DHwhthDA.js";import{i as t}from"./motion-CcCklTJG.js";var n=t();function r({current:t}){return n.jsx(`div`,{className:`-mt-3`,children:n.jsx(e,{label:`Perfil e conta`,items:[{to:`/perfil`,label:`Perfil`},{to:`/conta`,label:`Conta`}],current:t})})}export{r as t};
